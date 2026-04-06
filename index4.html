@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student-dropout-predictor</title>
+</head>
+<body>
+    <video muted autoplay id="bg-video">
+        <source src="./images-3/bg-op.mp4" type="video/mp4">
+    </video>
+    <div class="container">
+        <p>
+            Our analysis indicates that the student has a high risk of dropping out.<br>
+It is advised to provide academic support, counseling, and regular monitoring.<br>
+<a href="./index5.html">Recommendations</a>
+        </p>
+    </div>
+</body>
+<style>
+    body{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#bg-video{
+    position: fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+.container{
+    width: 1000px;
+    height: 600px;
+    background-color: rgba(214, 192, 24, 0.1);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-radius: 25px;
+    box-shadow: 0 8px 8px rgba(144, 129, 18, 0.1);
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-block: 600px;
+    line-height: 50px;
+    font-size: 25px;
+    color: rgb(76, 76, 9);
+    opacity: 0;
+    animation: fd 1.5s ease forwards;
+    animation-delay: 2s;
+}
+a{
+    color: yellow;
+}
+@keyframes fd{
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+</style>
+</html>
